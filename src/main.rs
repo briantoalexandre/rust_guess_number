@@ -21,7 +21,6 @@ fn input_with_context(print_value: &String, inp: &mut String) {
 fn start_game(chosen_number : &i32) {
     let mut user_input: i32;
     let mut count = 0;
-    let mut valid = true;
     println!("you found the number in {} tries", loop {
         let mut user_input_original : String = String::new();
         input_with_context(&String::from("guess : "), &mut user_input_original);
